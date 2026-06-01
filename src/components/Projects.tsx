@@ -9,6 +9,15 @@ interface Project {
 
 const projects: Project[] = [
   {
+    title: 'Dev Food',
+    description:
+      'Sistema de delivery em tempo real desenvolvido com NestJS no backend e Next.js no frontend, utilizando Docker para conteinerização. Conta com pedidos em tempo real, painel administrativo e experiência de usuário moderna. Claude Code foi utilizado para melhorar o design, auxiliar no deploy e sugerir melhorias nos padrões de código.',
+    demoUrl: 'https://dev-food-chi.vercel.app/',
+    repoUrl: 'https://github.com/Dvzeira/Dev-food',
+    icon: 'fas fa-utensils',
+    colorClass: 'devfood',
+  },
+  {
     title: 'Sistema Judicial Full Stack',
     description:
       'Sistema completo de gestão judicial desenvolvido com Laravel no backend, React no front-end e Docker para conteinerização da aplicação, contendo autenticação de usuários, operações completas de CRUD e geração de relatórios avançados para gerenciamento eficiente de processos e informações judiciais.',
@@ -34,15 +43,6 @@ const projects: Project[] = [
     repoUrl: 'https://github.com/Dvzeira/gestao-funcionarios',
     icon: 'fab fa-laravel',
     colorClass: 'bookstore',
-  },
-  {
-    title: 'Dev Food',
-    description:
-      'Sistema de delivery em tempo real desenvolvido com NestJS no backend e Next.js no frontend, utilizando Docker para conteinerização. Conta com pedidos em tempo real, painel administrativo e experiência de usuário moderna. Claude Code foi utilizado para melhorar o design, auxiliar no deploy e sugerir melhorias nos padrões de código.',
-    demoUrl: 'https://dev-food-chi.vercel.app/',
-    repoUrl: 'https://github.com/Dvzeira/Dev-food',
-    icon: 'fas fa-utensils',
-    colorClass: 'devfood',
   },
 ]
 
