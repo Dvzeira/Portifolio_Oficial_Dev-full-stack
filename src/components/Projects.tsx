@@ -36,13 +36,13 @@ const projects: Project[] = [
     colorClass: 'bookstore',
   },
   {
-    title: 'Página de Animes',
+    title: 'Dev Food',
     description:
-      'Catálogo de animes desenvolvido com integração a API externa, contendo sistema de busca, filtros avançados e interface moderna e responsiva, proporcionando uma navegação dinâmica e intuitiva para exploração de conteúdos.',
-    demoUrl: 'https://anime-api-page.vercel.app/',
-    repoUrl: 'https://github.com/Dvzeira/AnimeApiPage',
-    icon: 'fab fa-react',
-    colorClass: 'anime',
+      'Sistema de delivery em tempo real desenvolvido com NestJS no backend e Next.js no frontend, utilizando Docker para conteinerização. Conta com pedidos em tempo real, painel administrativo e experiência de usuário moderna. Claude Code foi utilizado para melhorar o design, auxiliar no deploy e sugerir melhorias nos padrões de código.',
+    demoUrl: 'https://dev-food-chi.vercel.app/',
+    repoUrl: 'https://github.com/Dvzeira/Dev-food',
+    icon: 'fas fa-utensils',
+    colorClass: 'devfood',
   },
 ]
 

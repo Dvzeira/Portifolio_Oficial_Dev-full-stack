@@ -379,7 +379,7 @@ html.dark .project-links .btn-sm:not(.btn-outline):hover {
 
 .api-stock::before { background: linear-gradient(135deg, #06b6d4, #0891b2); }
 .judicial::before  { background: linear-gradient(135deg, #8b5cf6, #7c3aed); }
-.anime::before     { background: linear-gradient(135deg, #f59e0b, #d97706); }
+.devfood::before   { background: linear-gradient(135deg, #f97316, #ea580c); }
 .bookstore::before { background: linear-gradient(135deg, #ec4899, #db2777); }
 
 .project-card:hover .image-placeholder {
