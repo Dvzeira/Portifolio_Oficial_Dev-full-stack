@@ -1,7 +1,7 @@
 import { useState, useEffect } from 'react'
 
 const FULL_TEXT = 'Desenvolvedor Full Stack'
-const msgHero = '<> Apaixonado por tecnologia, desenvolvimento e resolução de problemas</>'
+const msgHero = 'Davi'
 
 export default function Hero() {
   const [displayed, setDisplayed] = useState('')
@@ -29,7 +29,7 @@ export default function Hero() {
     <section id="home" className="hero">
       <div className="hero-container">
         <h1 className="hero-title">
-          <span>Olá, sou</span>
+          <span>Olá, sou o</span>
           <span className="gradient-text">{msgHero}</span>
         </h1>
 
