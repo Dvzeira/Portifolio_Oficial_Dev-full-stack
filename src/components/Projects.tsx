@@ -27,12 +27,12 @@ const projects: Project[] = [
     colorClass: 'judicial',
   },
   {
-    title: 'Consumindo API de Estoque',
+    title: 'Gestão Financeira para Casais',
     description:
       'Aplicação desenvolvida em React integrada a uma API externa de controle de estoque, contendo dashboard interativo, visualização dinâmica de dados e gráficos em tempo real para monitoramento eficiente de produtos, entradas, saídas e desempenho do estoque.',
-    demoUrl: 'https://estoque-dvzeira.vercel.app/',
-    repoUrl: 'https://github.com/Dvzeira/SistemaEstoque',
-    icon: 'fab fa-react',
+    demoUrl: 'https://gestao-finaceira-casais.vercel.app/login',
+    repoUrl: 'https://github.com/Dvzeira/gestao-finaceira-casais',
+    icon: 'devicon-nestjs-original colored',
     colorClass: 'api-stock',
   },
   {
