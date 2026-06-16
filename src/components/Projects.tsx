@@ -19,8 +19,7 @@ const projects: Project[] = [
   },
   {
     title: 'Gestão Financeira para Casais',
-    description:
-      'Aplicação desenvolvida em React integrada a uma API externa de controle de estoque, contendo dashboard interativo, visualização dinâmica de dados e gráficos em tempo real para monitoramento eficiente de produtos, entradas, saídas e desempenho do estoque.',
+    description: 'Sistema de gestão financeira para casais, desenvolvido em React.js e Nest.js, com foco em boas práticas, conteinerização com docker, arquitetura limpa e utilização da inteligência artificial de forma responsável para aumento da produtividade',
     demoUrl: 'https://gestao-finaceira-casais.vercel.app/login',
     repoUrl: 'https://github.com/Dvzeira/gestao-finaceira-casais',
     icon: 'devicon-nestjs-original',
