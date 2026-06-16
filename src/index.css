@@ -556,7 +556,7 @@ html.dark .project-card:hover {
   z-index: 1;
 }
 
-.api-stock::before { background: linear-gradient(140deg, #0ea5e9 0%, #0369a1 100%); }
+.api-stock::before { background: linear-gradient(140deg, #e11d48 0%, #7f1d1d 100%); }
 .judicial::before  { background: linear-gradient(140deg, #8b5cf6 0%, #4c1d95 100%); }
 .devfood::before   { background: linear-gradient(140deg, #f97316 0%, #9a3412 100%); }
 .bookstore::before { background: linear-gradient(140deg, #ec4899 0%, #9d174d 100%); }
