@@ -18,6 +18,15 @@ const projects: Project[] = [
     colorClass: 'devfood',
   },
   {
+    title: 'Gestão Financeira para Casais',
+    description:
+      'Aplicação desenvolvida em React integrada a uma API externa de controle de estoque, contendo dashboard interativo, visualização dinâmica de dados e gráficos em tempo real para monitoramento eficiente de produtos, entradas, saídas e desempenho do estoque.',
+    demoUrl: 'https://gestao-finaceira-casais.vercel.app/login',
+    repoUrl: 'https://github.com/Dvzeira/gestao-finaceira-casais',
+    icon: 'devicon-nestjs-original',
+    colorClass: 'api-stock',
+  },
+  {
     title: 'Sistema Judicial Full Stack',
     description:
       'Sistema completo de gestão judicial desenvolvido com Laravel no backend, React no front-end e Docker para conteinerização da aplicação, contendo autenticação de usuários, operações completas de CRUD e geração de relatórios avançados para gerenciamento eficiente de processos e informações judiciais.',
@@ -25,15 +34,6 @@ const projects: Project[] = [
     repoUrl: 'https://github.com/Dvzeira/TWT-sistema-processos',
     icon: 'fab fa-laravel',
     colorClass: 'judicial',
-  },
-  {
-    title: 'Gestão Financeira para Casais',
-    description:
-      'Aplicação desenvolvida em React integrada a uma API externa de controle de estoque, contendo dashboard interativo, visualização dinâmica de dados e gráficos em tempo real para monitoramento eficiente de produtos, entradas, saídas e desempenho do estoque.',
-    demoUrl: 'https://gestao-finaceira-casais.vercel.app/login',
-    repoUrl: 'https://github.com/Dvzeira/gestao-finaceira-casais',
-    icon: 'devicon-nestjs-original colored',
-    colorClass: 'api-stock',
   },
   {
     title: 'Gestão de Funcionários',
