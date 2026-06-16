@@ -52,7 +52,7 @@ export default function Hero() {
             <i className="fab fa-linkedin" /> LinkedIn
           </a>
           <a
-            href="Currículo Davi Andrade da Silva.pdf"
+            href="Curriculo_Davi_Andrade_Melhorado.pdf"
             className="btn btn-primary"
             target="_blank"
             rel="noreferrer"
