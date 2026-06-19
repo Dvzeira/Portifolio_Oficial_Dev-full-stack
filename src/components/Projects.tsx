@@ -29,7 +29,7 @@ const projects: Project[] = [
     title: 'Sistema Judicial Full Stack',
     description:
       'Sistema completo de gestão judicial desenvolvido com Laravel no backend, React no front-end e Docker para conteinerização da aplicação, contendo autenticação de usuários, operações completas de CRUD e geração de relatórios avançados para gerenciamento eficiente de processos e informações judiciais.',
-    demoUrl: 'https://github.com/Dvzeira/TWT-sistema-processos',
+    demoUrl: 'https://github.com/Dvzeira/ADV-PRO',
     repoUrl: 'https://github.com/Dvzeira/ADV-PRO',
     icon: 'fab fa-laravel',
     colorClass: 'judicial',
