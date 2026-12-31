@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react'
 
-const FULL_TEXT = 'Desenvolvedor Full Stack'
+const FULL_TEXT = 'Software Engineer'
 const msgHero = 'Davi'
 
 export default function Hero() {

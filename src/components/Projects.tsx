@@ -37,10 +37,10 @@ const projects: Project[] = [
   {
     title: 'Gestão de Funcionários',
     description:
-      'Sistema de gestão de funcionários desenvolvido com Laravel e Docker, contendo autenticação de usuários, sistema de login e funcionalidades completas de CRUD para gerenciamento eficiente de colaboradores em um ambiente containerizado e escalável.',
+      'Sistema de RH com ponto, folha de pagamento, férias e documentos, feito com NestJS, Next.js, PostgreSQL e Prisma. Desenvolvido com Spec Driven Development e TDD: a especificação veio antes do código, e cada regra é coberta por testes. Usa Clean Architecture na API e na web, Docker e CI/CD com GitHub Actions. Dá para testar sem criar conta.',
     demoUrl: 'https://github.com/Dvzeira/gestao-funcionarios',
     repoUrl: 'https://github.com/Dvzeira/gestao-funcionarios',
-    icon: 'fab fa-laravel',
+    icon: 'fas fa-user-clock',
     colorClass: 'bookstore',
   },
 ]

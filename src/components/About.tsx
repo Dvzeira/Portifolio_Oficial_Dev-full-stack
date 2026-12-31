@@ -8,23 +8,32 @@ export default function About() {
               Sobre Mim
             </h2>
             <p>
-              Meu nome é <strong>Davi Andrade da Silva</strong> e sou{' '}
-              <strong>Desenvolvedor Full Stack</strong>, com experiência prática em desenvolvimento e banco de dados.
+              <strong>Engenheiro de Software</strong> com experiência no desenvolvimento full stack de aplicações web
+              e ERPs.
             </p>
             <p>
-              Atuei como <strong>desenvolvedor SQL</strong> na empresa{' '}
-              <strong>Mentalistas Tecnologia</strong>, trabalhando com análise, manutenção e otimização de dados,
-              além de garantir o bom funcionamento de sistemas.
+              Atualmente, trabalho na <strong>TWT Info</strong>, no desenvolvimento do Marketplace, aplicação que
+              permite aos clientes contratar produtos e funcionalidades adicionais integrados ao Advwin+, ERP jurídico
+              da empresa. Atuei na implementação de funcionalidades e módulos da loja, como trial, contratação,
+              licenciamento, além de painéis para gestão de produtos, assinaturas, bilhetagem e auditoria. Também
+              desenvolvi APIs de integração com os módulos financeiro, pasta e ficha tempo do Advwin+, além de produtos
+              com workspaces customizados e microsserviços.
             </p>
             <p>
-              Nos últimos meses, também atuei como <strong>Desenvolvedor freelancer</strong>, desenvolvendo sites
-              e páginas com foco em performance, responsividade e boa experiência do usuário.
+              No dia a dia, participo das decisões de arquitetura da loja e dos produtos, e atuo no desenvolvimento full
+              stack junto com o time, utilizando <strong>Spec-Driven Development com IA e TDD</strong> para garantir que
+              os comportamentos definidos nas especificações sejam implementados corretamente. Além disso, busco extrair
+              o máximo potencial das LLMs, seguindo princípios de{' '}
+              <strong>Clean Architecture e Domain-Driven Design</strong>, unindo qualidade e agilidade nas entregas.
             </p>
             <p>
-              Possuo conhecimentos em{' '}
-              <strong>HTML, CSS, JavaScript, PHP, React, Node JS, Laravel, MySQL, Firebird e Docker</strong>,
-              atuando tanto no desenvolvimento front-end quanto no back-end. Sou um profissional em constante
-              evolução, com facilidade de aprendizado e foco em entregar soluções eficientes e de qualidade.
+              Anteriormente, na <strong>Strata Engenharia</strong>, desenvolvi o VDD (Validador de Despesas), sistema
+              para validação de despesas e custos de pessoal, integrado ao TOTVS RM e a APIs de terceiros. Atuei desde a
+              análise de requisitos e system design até o desenvolvimento full stack, testes automatizados, CI/CD e
+              DevOps.
+            </p>
+            <p>
+              <strong>Stack:</strong> React, Next.js, Node.js, NestJS, TypeScript, Laravel, PHP, C#, .NET, Docker e SQL.
             </p>
           </div>
 
@@ -33,11 +42,11 @@ export default function About() {
             <div className="education-list">
               <div className="education-item">
                 <span>Análise e Desenvolvimento de Sistemas</span>
-                <small>Uninter</small>
+                <small>Centro Universitário Una, 2024 – 2027</small>
               </div>
               <div className="education-item">
-                <span>Técnico em Programação</span>
-                <small>Vital Brasil</small>
+                <span>Técnico em Informática</span>
+                <small>Escola Politécnica de Minas Gerais (Polimig), 2022 – 2023</small>
               </div>
             </div>
           </div>
