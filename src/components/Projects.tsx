@@ -18,6 +18,15 @@ const projects: Project[] = [
     colorClass: 'devfood',
   },
   {
+    title: 'Gestão de Funcionários',
+    description:
+      'Sistema de RH com ponto, folha de pagamento, férias e documentos, feito com NestJS, Next.js, PostgreSQL e Prisma. Desenvolvido com Spec Driven Development e TDD: a especificação veio antes do código, e cada regra é coberta por testes. Usa Clean Architecture na API e na web, Docker e CI/CD com GitHub Actions. Dá para testar sem criar conta.',
+    demoUrl: 'https://expediente-ponto.vercel.app',
+    repoUrl: 'https://github.com/Dvzeira/gestao-funcionarios',
+    icon: 'fas fa-user-clock',
+    colorClass: 'bookstore',
+  },
+  {
     title: 'Gestão Financeira para Casais',
     description: 'Sistema de gestão financeira para casais, desenvolvido em React.js e Nest.js, com foco em boas práticas, conteinerização com docker, arquitetura limpa e utilização da inteligência artificial de forma responsável para aumento da produtividade',
     demoUrl: 'https://gestao-finaceira-casais.vercel.app/login',
@@ -33,15 +42,6 @@ const projects: Project[] = [
     repoUrl: 'https://github.com/Dvzeira/ADV-PRO',
     icon: 'fab fa-laravel',
     colorClass: 'judicial',
-  },
-  {
-    title: 'Gestão de Funcionários',
-    description:
-      'Sistema de RH com ponto, folha de pagamento, férias e documentos, feito com NestJS, Next.js, PostgreSQL e Prisma. Desenvolvido com Spec Driven Development e TDD: a especificação veio antes do código, e cada regra é coberta por testes. Usa Clean Architecture na API e na web, Docker e CI/CD com GitHub Actions. Dá para testar sem criar conta.',
-    demoUrl: 'https://github.com/Dvzeira/gestao-funcionarios',
-    repoUrl: 'https://github.com/Dvzeira/gestao-funcionarios',
-    icon: 'fas fa-user-clock',
-    colorClass: 'bookstore',
   },
 ]
 
